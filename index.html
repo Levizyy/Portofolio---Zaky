@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Zaky — Fullstack Developer | Portfolio Profesional"/>
+  <title>Zaky — Fullstack Developer | Z.dev</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet"/>
+  
+  <!-- CSS Link (Pastikan ini ada) -->
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <!-- Background Glow Effects -->
+  <div class="glow-bg glow-1"></div>
+  <div class="glow-bg glow-2"></div>
+
+  <!-- Header / Navbar -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Z<span class="logo-dot">.</span>dev</a>
+      
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">Tentang</a></li>
+          <li><a href="#skills" class="nav__link">Keahlian</a></li>
+          <li><a href="#projects" class="nav__link">Proyek</a></li>
+          <li><a href="#contact" class="nav__link">Kontak</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header__actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Ganti tema">
+          <span class="theme-icon moon">🌙</span>
+          <span class="theme-icon sun">☀️</span>
+        </button>
+        <a href="#contact" class="btn btn--primary header__cta">Ajak Kerja Sama</a>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Buka menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero reveal" id="hero">
+      <div class="container hero__inner">
+        <span class="badge glow-badge">✨ Tersedia untuk Proyek Freelance</span>
+        
+        <!-- Profile Photo (Sudah disesuaikan dengan nama file kamu) -->
+        <div class="profile-wrapper">
+          <div class="profile-ring"></div>
+          <img src="assets/iphone17.jpeg" alt="Zaky - Fullstack Developer" class="profile-img" onerror="this.src='https://ui-avatars.com/api/?name=Zaky&background=8b5cf6&color=fff&size=200'"/>
+          <div class="profile-status">
+            <span class="status-dot"></span>
+            <span class="status-text">Available</span>
+          </div>
+        </div>
+        
+        <h1 class="hero__title">Halo, Saya <span class="highlight">Zaky</span></h1>
+        <p class="hero__subtitle">Fullstack Developer</p>
+        <p class="hero__desc">Saya membangun pengalaman digital yang cepat, scalable, dan elegan — dari frontend pixel-perfect hingga arsitektur backend yang kokoh.</p>
+        
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--outline">Lihat Karya</a>
+          <a href="#contact" class="btn btn--primary glow-btn">Mari Berdiskusi</a>
+        </div>
+        
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num" data-count="0">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">Tahun Pengalaman</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="0">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">Proyek Selesai</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="0">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">Klien Puas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about reveal" id="about">
+      <div class="container about__inner">
+        <h2 class="section__title"><span>01</span> Tentang Saya</h2>
+        <h3 class="section__subtitle">Sosok di Balik Kode</h3>
+        <p class="about__tagline">Penuh semangat menciptakan solusi digital yang memberikan dampak nyata. 👩‍💻✦</p>
+        
+        <div class="about__content glass-card">
+          <h4>Zaky — Fullstack Web & Mobile Developer</h4>
+          <p>Saya adalah developer fullstack yang senang mengubah masalah kompleks menjadi solusi yang elegan dan intuitif. Dengan fokus pada arsitektur kode yang bersih dan pengalaman pengguna yang luar biasa, saya menjembatani kesenjangan antara desain dan rekayasa perangkat lunak.</p>
+          
+          <div class="tags">
+            <span class="tag">Clean Code</span>
+            <span class="tag">Fokus UI/UX</span>
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Open Source</span>
+            <span class="tag">Cepat Belajar</span>
+            <span class="tag">Kerja Sama Tim</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills reveal" id="skills">
+      <div class="container skills__inner">
+        <h2 class="section__title"><span>02</span> Keahlian</h2>
+        <h3 class="section__subtitle">Senjata Teknologi Saya</h3>
+        <p class="skills__desc">Stack teknologi pilihan untuk membangun aplikasi modern siap produksi.</p>
+        
+        <div class="skills__grid">
+          <div class="skill-card glass-card"><span class="skill__name">️ React / Next.js</span><span class="skill__lvl">Expert</span></div>
+          <div class="skill-card glass-card"><span class="skill__name">🟢 Node.js / Express</span><span class="skill__lvl">Advanced</span></div>
+          <div class="skill-card glass-card"><span class="skill__name"> React Native</span><span class="skill__lvl">Advanced</span></div>
+          <div class="skill-card glass-card"><span class="skill__name">🎨 TailwindCSS / CSS3</span><span class="skill__lvl">Expert</span></div>
+          <div class="skill-card glass-card"><span class="skill__name">🗄️ PostgreSQL / MongoDB</span><span class="skill__lvl">Advanced</span></div>
+          <div class="skill-card glass-card"><span class="skill__name">☁️ AWS / Vercel / Docker</span><span class="skill__lvl">Proficient</span></div>
+          <div class="skill-card glass-card"><span class="skill__name"> TypeScript</span><span class="skill__lvl">Advanced</span></div>
+          <div class="skill-card glass-card"><span class="skill__name">🔀 Git / CI/CD</span><span class="skill__lvl">Expert</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects reveal" id="projects">
+      <div class="container projects__inner">
+        <h2 class="section__title"><span>03</span> Proyek</h2>
+        <h3 class="section__subtitle">Karya Pilihan</h3>
+        <p class="projects__desc">Dibangun dengan presisi, passion, dan standar profesional.</p>
+        
+        <div class="projects__grid">
+          <!-- Project 1: Bioskop -->
+          <article class="project-card glass-card reveal-on-scroll">
+            <div class="project__header">
+              <div class="project__icon-wrapper">
+                <span class="project__icon"></span>
+                <span class="project__badge">Web App</span>
+              </div>
+              <span class="project__category">Entertainment • Booking System</span>
+            </div>
+            
+            <div class="project__content">
+              <h4>Bioskop — Platform Tiket Bioskop Modern</h4>
+              <p>Website pemesanan tiket bioskop dengan fitur pemilihan film, jadwal tayang real-time, pemilihan kursi interaktif, sistem booking terintegrasi, dan UI yang imersif.</p>
+              
+              <div class="tech-stack">
+                <span class="tech-item">React</span>
+                <span class="tech-item">Next.js</span>
+                <span class="tech-item">Firebase</span>
+                <span class="tech-item">TMDB API</span>
+                <span class="tech-item">TailwindCSS</span>
+              </div>
+            </div>
+            
+            <div class="project__footer">
+              <a href="https://github.com/Levizyy/bioskop-ticketing.gitt" target="_blank" rel="noopener" class="btn-github">
+                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                <span>View Repository</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: KeretaApi -->
+          <article class="project-card glass-card reveal-on-scroll">
+            <div class="project__header">
+              <div class="project__icon-wrapper">
+                <span class="project__icon">🚄</span>
+                <span class="project__badge">Web App</span>
+              </div>
+              <span class="project__category">Transportation • Booking System</span>
+            </div>
+            
+            <div class="project__content">
+              <h4>KeretaApi — Sistem Booking Tiket Kereta</h4>
+              <p>Platform pemesanan tiket kereta api dengan pencarian jadwal cerdas, pemilihan kursi visual, pembayaran terintegrasi, dan tampilan modern yang responsif di semua device.</p>
+              
+              <div class="tech-stack">
+                <span class="tech-item">Node.js</span>
+                <span class="tech-item">Express</span>
+                <span class="tech-item">PostgreSQL</span>
+                <span class="tech-item">Redis</span>
+                <span class="tech-item">JWT Auth</span>
+              </div>
+            </div>
+            
+            <div class="project__footer">
+              <a href="https://github.com/Levizyy/keretaapibooking.git" target="_blank" rel="noopener" class="btn-github">
+                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                <span>View Repository</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact reveal" id="contact">
+      <div class="container contact__inner">
+        <h2 class="section__title"><span>04</span> Kontak</h2>
+        <h3 class="section__subtitle">Mari Bangun Sesuatu Bersama</h3>
+        <p class="contact__desc">Punya ide proyek? Saya ingin mendengarnya. Kirim pesan atau hubungi langsung.</p>
+        
+        <div class="contact__wrapper">
+          <div class="contact__info glass-card">
+            <h4> Terbuka untuk Kolaborasi</h4>
+            <p>Saya tersedia untuk proyek freelance, kerja sama jangka panjang, dan posisi full-time. Baik MVP startup atau platform enterprise, mari wujudkan bersama.</p>
+            
+            <ul class="social-list">
+              <li>
+                <a href="https://github.com/Levizyy" target="_blank" rel="noopener" class="social-link">
+                  <svg class="social-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                  </svg>
+                  <span>github.com/Levizyy</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/zakyfvi._/" target="_blank" rel="noopener" class="social-link">
+                  <svg class="social-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                  </svg>
+                  <span>@zakyfvi._</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/628975249000" target="_blank" rel="noopener" class="social-link">
+                  <svg class="social-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                  <span>+62 897-5249-000</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          
+          <form class="contact__form glass-card" id="contactForm" action="https://formspree.io/f/XXXXXXX" method="POST">
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" required placeholder="Contoh: Budi Santoso"/>
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" required placeholder="budi@contoh.com"/>
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Ceritakan tentang proyek Anda..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary glow-btn">Kirim Pesan →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo">Z<span class="logo-dot">.</span>dev</span>
+      <p>Zaky — Dibuat dengan ♥ dan kode yang bersih</p>
+      <div class="footer__social">
+        <a href="https://github.com/Levizyy" target="_blank" rel="noopener" class="footer__github" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+      </div>
+      <p class="footer__copy">© 2026 Zaky. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- JS Link (Pastikan ini ada) -->
+  <script src="js/main.js"></script>
+</body>
+</html>
