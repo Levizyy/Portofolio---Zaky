@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <meta name="description" content="Zaky — Fullstack Developer | Portfolio Profesional"/>
+
+  <!-- Security headers (meta-equivalent) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://ui-avatars.com data:; form-action https://formspree.io; base-uri 'none'; frame-ancestors 'none'"/>
+  <meta name="referrer" content="strict-origin-when-cross-origin"/>
+
   <title>Zaky — Fullstack Developer | Z.dev</title>
   
   <!-- Fonts -->
@@ -55,7 +60,7 @@
         <!-- Profile Photo (Sudah disesuaikan dengan nama file kamu) -->
         <div class="profile-wrapper">
           <div class="profile-ring"></div>
-          <img src="assets/iphone17.jpeg" alt="Zaky - Fullstack Developer" class="profile-img" onerror="this.src='https://ui-avatars.com/api/?name=Zaky&background=8b5cf6&color=fff&size=200'"/>
+          <img src="assets/iphone17.jpeg" alt="Zaky - Fullstack Developer" class="profile-img" data-fallback="https://ui-avatars.com/api/?name=Zaky&background=8b5cf6&color=fff&size=200"/>
           <div class="profile-status">
             <span class="status-dot"></span>
             <span class="status-text">Available</span>
