@@ -22,8 +22,25 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // 🌗 Theme Toggle with localStorage
+  const readStoredTheme = () => {
+    try {
+      return localStorage.getItem('theme');
+    } catch (error) {
+      // localStorage can throw (private mode, disabled storage, security policy)
+      console.warn('Unable to read theme from localStorage:', error);
+      return null;
+    }
+  };
+  const writeStoredTheme = (value) => {
+    try {
+      localStorage.setItem('theme', value);
+    } catch (error) {
+      console.warn('Unable to persist theme to localStorage:', error);
+    }
+  };
+
   const themeBtn = document.getElementById('theme-toggle');
-  const savedTheme = localStorage.getItem('theme') || 'dark';
+  const savedTheme = readStoredTheme() || 'dark';
   document.documentElement.setAttribute('data-theme', savedTheme);
 
   if (themeBtn) {
@@ -31,20 +48,22 @@ document.addEventListener('DOMContentLoaded', () => {
       const current = document.documentElement.getAttribute('data-theme');
       const next = current === 'light' ? 'dark' : 'light';
       document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
+      writeStoredTheme(next);
     });
   }
 
   //  Header Scroll Effect
   const header = document.getElementById('header');
-  const onScroll = () => {
-    if (window.scrollY > 50) {
-      header.classList.add('scrolled');
-    } else {
-      header.classList.remove('scrolled');
-    }
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
+  if (header) {
+    const onScroll = () => {
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
 
   // 🎬 Scroll Reveal Animation (Intersection Observer)
   const revealElements = document.querySelectorAll('.reveal, .reveal-on-scroll');
@@ -98,10 +117,12 @@ document.addEventListener('DOMContentLoaded', () => {
     contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const btn = contactForm.querySelector('button[type="submit"]');
-      const originalText = btn.innerHTML;
-      
-      btn.innerHTML = 'Mengirim...';
-      btn.disabled = true;
+      const originalText = btn ? btn.innerHTML : '';
+
+      if (btn) {
+        btn.innerHTML = 'Mengirim...';
+        btn.disabled = true;
+      }
 
       try {
         // Simulasi sukses (hapus jika sudah connect backend)
@@ -110,10 +131,13 @@ document.addEventListener('DOMContentLoaded', () => {
         alert('✅ Pesan berhasil dikirim! Saya akan segera membalas.');
         contactForm.reset();
       } catch (error) {
+        console.error('Contact form submission failed:', error);
         alert('❌ Terjadi kesalahan. Silakan coba lagi atau hubungi via WhatsApp.');
       } finally {
-        btn.innerHTML = originalText;
-        btn.disabled = false;
+        if (btn) {
+          btn.innerHTML = originalText;
+          btn.disabled = false;
+        }
       }
     });
   }
@@ -122,12 +146,21 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       const href = this.getAttribute('href');
-      if (href === '#') return;
-      
-      const target = document.querySelector(href);
+      if (!href || href === '#') return;
+
+      // querySelector throws on malformed selectors (e.g. "#!", "#/route")
+      let target;
+      try {
+        target = document.querySelector(href);
+      } catch (error) {
+        console.warn('Invalid anchor selector, skipping smooth scroll:', href, error);
+        return;
+      }
+
       if (target) {
         e.preventDefault();
-        const headerHeight = document.getElementById('header').offsetHeight;
+        const headerEl = document.getElementById('header');
+        const headerHeight = headerEl ? headerEl.offsetHeight : 0;
         const targetPosition = target.getBoundingClientRect().top + window.scrollY - headerHeight;
         
         window.scrollTo({ top: targetPosition, behavior: 'smooth' });
