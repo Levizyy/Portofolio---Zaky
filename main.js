@@ -1,5 +1,15 @@
 document.addEventListener('DOMContentLoaded', () => {
-  
+
+  // 🖼️ Image Fallback (CSP-safe, replaces inline onerror)
+  document.querySelectorAll('img[data-fallback]').forEach(img => {
+    img.addEventListener('error', () => {
+      const fallback = img.getAttribute('data-fallback');
+      if (fallback && img.src !== fallback) {
+        img.src = fallback;
+      }
+    });
+  });
+
   // 📱 Mobile Navigation Toggle
   const navToggle = document.getElementById('nav-toggle');
   const nav = document.getElementById('nav');
